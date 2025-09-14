@@ -1,18 +1,25 @@
 package com.jessicaraposo.sendemail.service.exception;
 
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-
 import java.time.Instant;
 import java.util.List;
 
-@Data
-@NoArgsConstructor
-@AllArgsConstructor
 public class ApiError {
     private Instant timestamp;
     private int status;
     private String error;
     private List<String> details;
+
+    public ApiError() { }
+
+    public Instant getTimestamp() { return timestamp; }
+    public void setTimestamp(Instant timestamp) { this.timestamp = timestamp; }
+
+    public int getStatus() { return status; }
+    public void setStatus(int status) { this.status = status; }
+
+    public String getError() { return error; }
+    public void setError(String error) { this.error = error; }
+
+    public List<String> getDetails() { return details; }
+    public void setDetails(List<String> details) { this.details = details; }
 }
